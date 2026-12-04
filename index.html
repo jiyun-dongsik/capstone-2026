@@ -9,7 +9,7 @@
 <meta property="og:title" content="DIGITAL BALANCE × NFC 숏폼 프리존" />
 <meta property="og:description" content="숏폼 몰입도·충동성·집중력 저하 연구(N=194)와 NFC 숏폼 프리존 3단계 모델 체험 시연" />
 <meta property="og:type" content="website" />
-<link rel="stylesheet" href="assets/style.css?v=20261204h" />
+<link rel="stylesheet" href="assets/style.css?v=20261204i" />
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230A2342'/><path d='M20 38c0-8 5-14 12-14s12 6 12 14' stroke='%23FF6B5B' stroke-width='5' fill='none' stroke-linecap='round'/><circle cx='32' cy='44' r='3.5' fill='%236FB6FF'/></svg>" />
 </head>
 <body>
@@ -30,7 +30,7 @@
     <div class="hero-stats">
       <div class="hs"><b>N=194</b><span>분석 대상</span></div>
       <div class="hs"><b>73.2%</b><span>표본 중 간호학과</span></div>
-      <div class="hs"><b>51.0%</b><span>하루 4시간↑</span></div>
+      <div class="hs"><b>51.0%</b><span>하루 숏폼 4시간↑</span></div>
       <div class="hs"><b>30.0%</b><span>집중력 저하 설명력</span></div>
     </div>
     <div class="hero-cta">
@@ -93,7 +93,7 @@
 
           <div class="quiz" id="quiz">
             <div class="q" data-q="1">
-              <p class="q-t"><span class="q-n">Q1</span>하루 스마트폰 사용 시간이 <b>4시간 이상</b>인가요?</p>
+              <p class="q-t"><span class="q-n">Q1</span>하루 숏폼 시청 시간이 <b>4시간 이상</b>인가요?</p>
               <div class="q-btns">
                 <button class="chip chip-y" data-v="1">예</button>
                 <button class="chip chip-n" data-v="0">아니오</button>
@@ -131,7 +131,7 @@
           <div class="pane-head">
             <span class="tag tag-navy">STEP 2 · NFC-LOCK</span>
             <h3 id="lockTitle">실습실 입구 태그에 스마트폰을 대세요</h3>
-            <p class="pane-sub" id="lockSub">태깅 한 번으로 릴스·숏츠·틱톡이 잠기고, <b>‘지금은 환자안전 시간’</b>이라는 자각 화면이 뜹니다. 물리적 차단과 심리적 자각을 동시에 거는 단계입니다.</p>
+            <p class="pane-sub" id="lockSub">태깅 한 번으로 릴스·숏츠·틱톡이 잠기고, <b>‘지금은 대상자 안전 시간’</b>이라는 자각 화면이 뜹니다. <b>다시 NFC 태그를 대기 전에는 임의로 해제할 수 없습니다.</b></p>
           </div>
 
           <div class="nfc-stage" id="nfcStage">
@@ -161,7 +161,7 @@
         <div class="pane" data-pane="locked">
           <div class="lock-screen" id="lockScreen">
             <div class="ls-top">
-              <span class="ls-mode">환자안전 집중 모드</span>
+              <span class="ls-mode">대상자 안전 집중 모드</span>
               <span class="ls-live"><i></i>잠금 중</span>
             </div>
             <p class="ls-where" id="lsWhere">극동대학교 간호학과 · 임상실습실</p>
@@ -175,17 +175,26 @@
                 <span>몰입 유지</span>
               </div>
             </div>
-            <p class="ls-quote" id="lsQuote">지금은 <b>환자안전 시간</b>입니다<br />1분 숏폼 대신 온전한 집중</p>
+            <p class="ls-quote" id="lsQuote">지금은 <b>대상자 안전 시간</b>입니다<br />1분 숏폼 대신 온전한 집중</p>
             <ul class="lock-list">
               <li><span class="app-dot reels">R</span>인스타그램 릴스 <b>잠금</b></li>
               <li><span class="app-dot shorts">S</span>유튜브 숏츠 <b>잠금</b></li>
               <li><span class="app-dot tiktok">T</span>틱톡 <b>잠금</b></li>
             </ul>
-            <p class="ls-note">잠금은 근무·실습이 끝나면 자동 해제됩니다. (프로토타입 시연 화면)</p>
+            <div class="ls-allow">
+              <span class="app-dot call" aria-hidden="true">☎</span>
+              <span class="app-dot sms" aria-hidden="true">✉</span>
+              <span class="app-dot kakao" aria-hidden="true">K</span>
+              <span class="ls-allow-t">전화 · 문자 · 카카오톡 <b>허용</b></span>
+            </div>
+            <p class="ls-guard"><span aria-hidden="true">🔒</span>중도 해제 불가 · NFC 재태깅 시 해제</p>
+            <p class="ls-note">잠금 중에도 비상 연락은 그대로 가능합니다. (프로토타입 시연 화면)</p>
           </div>
-          <div class="pane-foot row">
-            <button class="btn btn-primary" id="endDemo">실천 마치기</button>
-            <button class="btn btn-line" id="resetFromLock">잠금 해제</button>
+          <div class="pane-foot">
+            <button class="btn btn-primary btn-wide" id="unlockRetag">
+              <span aria-hidden="true">📱</span><span>NFC 재태깅으로 해제하기</span>
+            </button>
+            <p class="hint center" id="retagHint">잠금은 바로 풀리지 않습니다. 태그에 한 번 더 대야 해제됩니다.</p>
           </div>
         </div>
 
@@ -224,7 +233,7 @@
       </div>
 
       <p class="demo-foot">
-        실제 현장 적용 : 실습실·휴게실 입구에 NFC 스티커를 부착하고, 태깅 시 자동화 앱(iOS 단축어 · Android 루틴)이 SNS·숏폼 앱을 잠그도록 설정합니다.
+        실제 현장 적용 : 실습실·휴게실 입구에 NFC 스티커를 부착하고, 태깅 시 자동화 앱(iOS 단축어 · Android 루틴)이 SNS·숏폼 앱을 잠그도록 설정합니다. 전화·문자·카카오톡은 허용되어 비상 연락에 지장이 없고, 잠금은 다시 태그하기 전에는 풀리지 않습니다.
       </p>
     </div>
   </section>
@@ -244,7 +253,7 @@
           <small>충동성 2.25 · 집중력 저하 2.65</small>
         </div>
         <div class="kpi">
-          <b>51.0%</b><span>하루 4시간 이상 사용</span>
+          <b>51.0%</b><span>하루 4시간 이상 시청</span>
           <small>3~4시간 36.6% · 2~3시간 11.9%</small>
         </div>
         <div class="kpi">
@@ -281,11 +290,11 @@
 
       <div class="grid-2">
         <div class="card">
-          <h3 class="card-t">스마트폰 사용시간에 따른 차이</h3>
+          <h3 class="card-t">숏폼 시청시간에 따른 차이</h3>
           <div class="table-scroll">
             <table class="tbl">
               <thead>
-                <tr><th>구분</th><th>숏폼 몰입도</th><th>충동성</th><th>집중력 저하</th></tr>
+                <tr><th>숏폼 시청시간</th><th>숏폼 몰입도</th><th>충동성</th><th>집중력 저하</th></tr>
               </thead>
               <tbody>
                 <tr><td>3시간 미만 (n=24)</td><td>2.42</td><td>2.04</td><td>2.34</td></tr>
@@ -365,10 +374,10 @@
         <summary>논의 · 결론 · 제언 <span class="acc-ico">＋</span></summary>
         <div class="acc-body">
           <h4>논의</h4>
-          <p>본 연구 표본(N=194) 중 하루 4시간 이상 사용군(51.0%)에서 숏폼 몰입도·충동성·집중력 저하가 모두 유의하게 높았습니다(p&lt;.001). 숏폼 몰입도는 충동성을 높였고(β=.352), 강화된 충동성은 집중력 저하를 가장 크게 예측했습니다(β=.401). 즉 집중력 저하를 줄이려면 <b>시청 시간만 줄이는 개입이 아니라 충동조절 훈련</b>을 함께 설계해야 합니다.</p>
+          <p>본 연구 표본(N=194) 중 하루 4시간 이상 시청군(51.0%)에서 숏폼 몰입도·충동성·집중력 저하가 모두 유의하게 높았습니다(p&lt;.001). 숏폼 몰입도는 충동성을 높였고(β=.352), 강화된 충동성은 집중력 저하를 가장 크게 예측했습니다(β=.401). 즉 집중력 저하를 줄이려면 <b>시청 시간만 줄이는 개입이 아니라 충동조절 훈련</b>을 함께 설계해야 합니다.</p>
           <p>숏폼 과의존이 높을수록 주의력 조절·학습몰입이 낮았고(신요선 외, 2026; 이지수 외, 2025), 자기조절 기반 예방프로그램이 과의존을 낮췄습니다(권명순·유정순, 2020). 충동성은 BIS(Patton et al., 1995), 주의력은 ASRS(Kessler et al., 2005)로 측정했습니다.</p>
           <h4>결론</h4>
-          <p>숏폼 몰입도와 충동성은 집중력 저하의 <b>30.0%</b>를 설명하는 주요 예측 요인이었고, 그중 충동성이 가장 큰 영향을 미쳤습니다(β=.401). 예비 간호사의 주의집중력 저하는 투약 오류·응급처치 지연으로 이어질 수 있어 환자안전 위험이 크므로, 충동조절 교육과 NFC 숏폼 차단 중재를 제안합니다.</p>
+          <p>숏폼 몰입도와 충동성은 집중력 저하의 <b>30.0%</b>를 설명하는 주요 예측 요인이었고, 그중 충동성이 가장 큰 영향을 미쳤습니다(β=.401). 예비 간호사의 주의집중력 저하는 투약 오류·응급처치 지연으로 이어질 수 있어 대상자 안전 위험이 크므로, 충동조절 교육과 NFC 숏폼 차단 중재를 제안합니다.</p>
           <h4>제언</h4>
           <ul class="bul">
             <li><b>대학</b> : 실습 전 오리엔테이션(OT)에 3단계 모델 시범 적용, 실습실 NFC 잠금 시범 운영</li>
@@ -482,6 +491,6 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="assets/app.js?v=20261204e"></script>
+<script src="assets/app.js?v=20261204f"></script>
 </body>
 </html>
