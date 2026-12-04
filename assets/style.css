@@ -471,7 +471,7 @@ height:12px;border-radius:99px;background:#E9F0FA;overflow:hidden}
   align-self:flex-start;font-size:8.5px;font-weight:700;color:#FFD3CD;
   border:1px solid rgba(255,107,91,.5);border-radius:999px;padding:2px 8px;position:relative;z-index:1;
 }
-.paper-info h3{font-size:18px;font-weight:800}
+.paper-info h3{font-size:16.5px;font-weight:800;line-height:1.45;letter-spacing:-.02em;word-break:keep-all}
 .paper-info > p{font-size:12.5px;color:var(--muted);margin-top:4px}
 .paper-list{display:grid;gap:5px;margin:14px 0 18px}
 .paper-list li{position:relative;padding-left:14px;font-size:13px;color:var(--body)}
