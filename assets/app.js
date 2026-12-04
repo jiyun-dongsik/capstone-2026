@@ -257,6 +257,7 @@
     els.nfcHint.textContent = MODES[mode].nfcHint;
     els.timer.textContent = '00:00';
     els.ring.style.strokeDashoffset = '326.7';
+    els.practice.querySelectorAll('input').forEach(cb => { cb.checked = false; });
     if (!keepMode) applyMode(mode);
     showPane('1', 1);
   }

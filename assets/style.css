@@ -145,7 +145,7 @@ b,strong{font-weight:700}
 /* ---------- demo card ---------- */
 .demo-card{
   background:#fff;border:1px solid var(--line);border-radius:24px;
-  box-shadow:var(--shadow-lg);overflow:hidden;
+  box-shadow:var(--shadow-lg);overflow:hidden;scroll-margin-top:70px;
 }
 .situ{
   display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px;
@@ -411,26 +411,15 @@ b,strong{font-weight:700}
 .tbl tr.sum td{color:var(--muted);font-size:11.5px}
 .tbl-wide{min-width:480px}
 
-.corr{
-  position:relative;display:grid;grid-template-columns:1fr auto 1fr;gap:8px;
-  align-items:center;padding:8px 0 4px;
-}
-.corr-node{
-  display:grid;place-items:center;text-align:center;font-size:12px;font-weight:800;
-  color:var(--navy);background:#fff;border:1.5px solid #CFE0F6;border-radius:12px;
-  padding:12px 8px;min-height:52px;line-height:1.3;
-}
-.corr-node.main{background:var(--navy);color:#fff;border-color:var(--navy)}
-.corr-mid{display:grid;gap:34px;padding:0 4px}
-.corr-line{position:relative;display:block;width:44px;height:1.5px;background:#B9D2F2}
-.corr-line i{
-  position:absolute;left:50%;top:-16px;transform:translateX(-50%);
-  font-style:normal;font-size:11px;font-weight:800;color:var(--blue);
-}
-.corr-col{display:grid;gap:10px}
-.corr-side{grid-column:1 / -1;text-align:center;font-size:11.5px;color:var(--muted)}
-.corr-side span{font-weight:800;color:var(--coral)}
-.corr-side small{margin-left:4px}
+.corr{display:grid;gap:9px;padding:4px 0}
+.corr-row{display:grid;grid-template-columns:1fr 70px 44px;align-items:center;gap:8px}
+.corr-l{font-size:12px;font-weight:600;color:var(--body)}
+.corr-bar{height:9px;border-radius:99px;background:#E9F0FA;overflow:hidden}
+.corr-bar i{display:block;height:100%;border-radius:99px;background:var(--sky)}
+.corr-row b{font-size:13px;color:var(--navy);text-align:right;font-variant-numeric:tabular-nums}
+.corr-row.is-strong .corr-l{color:#D9483A;font-weight:800}
+.corr-row.is-strong .corr-bar i{background:var(--coral)}
+.corr-row.is-strong b{color:#D9483A}
 
 .acc{
   background:#FBFDFF;border:1px solid var(--line);border-radius:16px;margin-bottom:10px;overflow:hidden;
@@ -532,6 +521,10 @@ b,strong{font-weight:700}
 }
 .toast.on{opacity:1;transform:translate(-50%,0)}
 
+@media(max-width:420px){
+  .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .step-t{display:none}
+}
 @media(min-width:820px){
   .pc{display:inline}
   .hero-inner{padding:74px 0 60px}
