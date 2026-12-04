@@ -64,7 +64,7 @@ b,strong{font-weight:700}
   font-weight:800;line-height:1.32;letter-spacing:-.03em;
 }
 .hero-sub{
-  max-width:760px;font-size:12.5px;line-height:1.6;color:#9FB9DA;letter-spacing:.005em;
+  max-width:820px;font-size:12.5px;line-height:1.6;color:#9FB9DA;letter-spacing:.005em;
 }
 .hero-meta{
   display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;
