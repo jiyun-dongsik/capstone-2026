@@ -333,7 +333,7 @@ b,strong{font-weight:700}
 .app-dot.tiktok{background:#111}
 .ls-note{font-size:11px;color:#7F9CBC;text-align:center}
 .ls-allow{
-  display:flex;align-items:center;gap:7px;margin:0 0 10px;
+  display:flex;flex-wrap:wrap;align-items:center;gap:6px 7px;margin:0 0 10px;
   background:rgba(123,224,168,.1);border:1px solid rgba(123,224,168,.24);
   border-radius:11px;padding:9px 12px;
 }
@@ -347,7 +347,7 @@ b,strong{font-weight:700}
   background:#7BE0A8;border-radius:999px;padding:2px 8px;vertical-align:1px;
 }
 .ls-guard{
-  display:flex;align-items:center;justify-content:center;gap:6px;
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;
   margin:0 0 6px;padding:8px 10px;border-radius:10px;
   font-size:12px;font-weight:800;color:#FFD8D2;text-align:center;
   background:rgba(255,107,91,.14);border:1px dashed rgba(255,180,169,.45);
