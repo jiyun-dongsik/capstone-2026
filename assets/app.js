@@ -70,6 +70,7 @@
     reportMeta: $('#reportMeta'),
     practice: $('#practice'),
     msgBox: $('#msgBox p'),
+    endDemo: $('#endDemo'),
     toast: $('#toast')
   };
 
