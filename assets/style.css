@@ -492,7 +492,7 @@ height:12px;border-radius:99px;background:#E9F0FA;overflow:hidden}
   background:var(--navy);color:#fff;font-size:13px;font-weight:800;letter-spacing:-.02em;
 }
 .contact-org b{display:block;font-size:15px;color:var(--ink)}
-.contact-org span{display:block;font-size:11.5px;color:var(--muted);margin-top:1px}
+.contact-org > div span{display:block;font-size:11.5px;color:var(--muted);margin-top:1px}
 .members{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0}
 .members li{
   font-size:12.5px;font-weight:700;color:var(--navy);
